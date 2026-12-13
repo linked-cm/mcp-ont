@@ -65,7 +65,7 @@
     "@_linked/core": "^2.41.0"
   },
   "devDependencies": {
-    "@_linked/cli": "^1.57.0",
+    "@_linked/cli": "^2.0.0",
     "@changesets/cli": "^3.0.0",
     "@types/node": "^22.13.14",
     "n3": "^1.26.0",
